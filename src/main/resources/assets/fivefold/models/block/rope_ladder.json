@@ -1,0 +1,9 @@
+{
+  "textures": { "rope": "fivefold:block/rope_ladder", "particle": "fivefold:block/rope_ladder" },
+  "elements": [
+    { "from": [0, 0, 8], "to": [16, 16, 8],
+      "faces": { "north": { "uv": [0, 0, 16, 16], "texture": "#rope" }, "south": { "uv": [0, 0, 16, 16], "texture": "#rope" } } },
+    { "from": [8, 0, 0], "to": [8, 16, 16],
+      "faces": { "east": { "uv": [0, 0, 16, 16], "texture": "#rope" }, "west": { "uv": [0, 0, 16, 16], "texture": "#rope" } } }
+  ]
+}
